@@ -2,15 +2,7 @@
 
 I build AI-assisted engineering tools, debugging platforms, and infrastructure that turn messy production work into faster, repeatable systems.
 
-Most of my professional work has been at IBM, where I have moved between customer-facing support, platform engineering, AI/ML infrastructure, and developer productivity. The common thread is leverage: find the manual path engineers repeat every day, then turn it into software that scales across teams.
-
-## Work I Keep Coming Back To
-
-- Built WebIPCS, a full-stack diagnostic platform used by 500+ support engineers across roughly 3,000 investigations per year, saving 1-2 hours per issue and cutting support-tool mastery from about 2 years to 2 months.
-- Created Analysis on Arrival, a Python-based automation layer for production diagnostics that touched roughly 10,000 cases per year and saved about 5,000 hours of manual investigation time.
-- Led infrastructure and DevOps work for Machine Learning for z/OS, supporting 200+ production deployments for high-volume transaction and overnight batch workloads.
-- Built Jenkins, MCP, and agentic automation that investigates build failures and engineering issues for a 30-person development team.
-- Built security remediation agents for Node.js and Python that handle dependency analysis, patching, code changes, and validation.
+Most of my professional work has been at IBM, where I have worked across customer-facing support, production diagnostics, AI/ML infrastructure, DevOps, and developer productivity. I have built tools for debugging complex systems, automated repeated engineering and support tasks, helped production teams move faster, and worked on AI-assisted systems that make hard operational problems easier to investigate and resolve.
 
 ## Current Interests
 
