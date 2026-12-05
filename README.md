@@ -1,28 +1,39 @@
-# Phil
+# Phil Lopez
 
-I build AI-assisted engineering tools, debugging platforms, and infrastructure that turn messy production work into faster, repeatable systems.
+**Senior Software Engineer at IBM · AI & Systems Engineering · Founder of Robot Future**
 
-Most of my professional work has been at IBM, where I have worked across customer-facing support, production diagnostics, AI/ML infrastructure, DevOps, and developer productivity. I have built tools for debugging complex systems, automated repeated engineering and support tasks, helped production teams move faster, and worked on AI-assisted systems that make hard operational problems easier to investigate and resolve.
+[Robot Future](https://www.robot-future.com/) · [Interactive Portfolio](https://projectempire.robot-future.com/) · [Buster’s TD on Steam](https://store.steampowered.com/app/1316530/Busters_TD)
 
-## Current Interests
+I’ve spent the past decade building mainframe software, developer tools, and distributed systems. At IBM, I work on bringing AI to z/OS on IBM Z, with a focus on hardware-accelerated inference, production diagnostics, and engineering automation.
 
-AI-native developer experience, agentic debugging, code intelligence, infrastructure automation, observability, internal platforms, and practical LLM systems that make engineers measurably faster.
+Earlier at IBM, I helped customers through critical z/OS incidents and built WebIPCS, a browser-based interface for IBM’s dump-analysis tooling. Outside IBM, I run Robot Future, where I build software and games and write about what AI makes possible.
 
-## Projects
+## Selected Projects
 
-- [RobotStack](https://github.com/BigOtis/RobotStack) - reusable Codex skill and Claude Code companion pack for deploying a full-stack site to GitHub, MongoDB Atlas, Google Cloud Run, Google Cloud Storage, Secret Manager, and DNS.
-- [Project Empire](https://github.com/BigOtis/Project-Empire) - a 4X-inspired portfolio framework that turns projects and work history into an interactive strategy map. Live version: [projectempire.robot-future.com](https://projectempire.robot-future.com).
-- [LocalTalker](https://github.com/BigOtis/LocalTalker) - Unreal Engine plugin stack for local voice-driven NPC conversations using Whisper, llama.cpp, Kokoro TTS, and UE components/subsystems.
-- [Resume AI](https://github.com/BigOtis/resume-ai) - AI-assisted resume tailoring system with grounded profile facts, editable HTML resumes, ATS-focused variants, and verified one-page PDF export.
-- [Polylogue](https://github.com/BigOtis/Polylogue) - web-based multi-agent discussion interface with persistent history and local model support.
-- [Robot Future](https://www.robot-future.com/article/69e8284090457dba8223b433) - writing and experiments around AI tooling, software, games, and future-facing technology.
+| Project | What it does |
+| --- | --- |
+| [Cohesion](https://www.robot-future.com/studio#cohesion) | A first-person Unreal Engine 5 game where COLIN, a locally run AI companion, can act on your instructions in the game. |
+| [RobotStack](https://github.com/BigOtis/RobotStack) | Reusable Codex and Claude Code workflows for deploying full-stack sites to Google Cloud Run. |
+| [Project Empire](https://projectempire.robot-future.com/) | A playable Three.js portfolio inspired by 4X strategy games. Fly between islands to explore the projects and work behind each city. |
+| [Polylogue](https://github.com/BigOtis/Polylogue) | A shared chat room for people and multiple AI agents, with conversation history and local models through Ollama. |
+| [Buster’s TD](https://store.steampowered.com/app/1316530/Busters_TD) | My physics-driven tower defense game, shipped on Steam and rebuilt in Unreal Engine 5. |
+| [Resume AI](https://github.com/BigOtis/resume-ai) | Tailors resumes from verified experience and exports editable HTML and one-page PDFs. |
+| [Robot Future](https://www.robot-future.com/) | My independent studio and journal for software, games, AI experiments, and technical writing. |
 
-## Tooling I Use Often
+## What I’m Working On
 
-Python, TypeScript, Node.js, React, C++, Scala, Docker, Jenkins, GitHub Actions, Google Cloud, MongoDB, PostgreSQL, OpenAI APIs, local LLMs, MCP, Cursor, Codex, Claude Code, Unreal Engine, Grafana, and enterprise support/debugging systems.
+- **Agentic software engineering** · Coding agents, context engineering, and repeatable development workflows.
+- **Automated research** · Multi-agent research environments for mathematical reasoning and computational complexity, with Lean to check proofs.
+- **AI infrastructure** · Local inference, distributed systems, hardware acceleration, and explainable AI.
+- **Interactive AI** · Language models that take part in real-time simulations and act in game worlds.
 
-## Links
+## Technologies
 
-- [Portfolio Map](https://projectempire.robot-future.com)
-- [GitHub Resume System](https://github.com/BigOtis/resume-ai)
-- [Steam Game](https://store.steampowered.com/app/1316530/Busters_TD)
+- **Languages** · Python, C++, Java, Scala, TypeScript, JavaScript, Assembly
+- **AI** · LLMs, agent orchestration, MCP, llama.cpp, Whisper, model inference
+- **Infrastructure** · Kubernetes, OpenShift, Docker, Google Cloud, Spark, Kafka, Jenkins, GitHub Actions
+- **Development** · React, Node.js, Unreal Engine, MongoDB, PostgreSQL, gRPC
+
+## The Good Robot Future
+
+I’m interested in how AI can accelerate scientific discovery, improve software engineering, and help us solve problems that have been out of reach. I started Robot Future to explore what it takes to build that future responsibly.
