@@ -27,12 +27,9 @@ Earlier at IBM, I helped customers through critical z/OS incidents and built Web
 - **AI infrastructure** · Local inference, distributed systems, hardware acceleration, and explainable AI.
 - **Interactive AI** · Language models that take part in real-time simulations and act in game worlds.
 
-## Technologies
+## My Setup
 
-- **Languages** · Python, C++, Java, Scala, TypeScript, JavaScript, Assembly
-- **AI** · LLMs, agent orchestration, MCP, llama.cpp, Whisper, model inference
-- **Infrastructure** · Kubernetes, OpenShift, Docker, Google Cloud, Spark, Kafka, Jenkins, GitHub Actions
-- **Development** · React, Node.js, Unreal Engine, MongoDB, PostgreSQL, gRPC
+I use Codex, Cursor, and Grokbot in my day-to-day workflow. I run local inference on an RTX 5070 and use multi-agent orchestration to coordinate coding and research tasks.
 
 ## The Good Robot Future
 
