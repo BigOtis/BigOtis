@@ -1,6 +1,6 @@
 # Phil Lopez
 
-**Senior Software Engineer at IBM · AI & Systems Engineering · Founder of Robot Future**
+**Software Engineer at IBM · AI & Systems Engineering · Founder of Robot Future**
 
 [Robot Future](https://www.robot-future.com/) · [Interactive Portfolio](https://projectempire.robot-future.com/) · [Buster’s TD on Steam](https://store.steampowered.com/app/1316530/Busters_TD)
 
